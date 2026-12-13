@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abdallatif
 
-<!--
-**abd-allatef-qope/abd-allatef-qope** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I'm Abdallatif, a Frontend Developer Trainee at DEVMMND.
 
-Here are some ideas to get you started:
+## What I Know
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+
+## What I'm Learning
+
+- JavaScript
+- Tailwind CSS
+- SQL
+- C#
+
+## Contact
+
+- Email: a.qope@devmmnd.com
